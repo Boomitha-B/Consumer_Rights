@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Simplified overview of the Consumer Protection Act 2019 and the 3-tier grievance redressal system in India.">
+    <title>CPA Awareness | Consumer Rights Awareness Portal</title>
+
+    <!-- Design System -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        .tier-ladder {
+            display: flex;
+            flex-direction: column-reverse;
+            gap: var(--space-sm);
+            margin: var(--space-lg) 0;
+            max-width: 800px;
+        }
+
+        .tier {
+            padding: var(--space-md) var(--space-lg);
+            border-radius: var(--radius-md);
+            color: white;
+            position: relative;
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .tier:hover {
+            transform: translateX(15px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .tier-1 {
+            background: var(--primary-gradient);
+            width: 100%;
+        }
+
+        .tier-2 {
+            background: var(--secondary-gradient);
+            width: 85%;
+        }
+
+        .tier-3 {
+            background: var(--secondary-teal);
+            width: 70%;
+        }
+
+        .tier h3 {
+            color: white;
+            margin: 0;
+            font-size: 1.5rem;
+        }
+
+        .tier span {
+            font-size: 1rem;
+            font-weight: 600;
+            background: rgba(0, 0, 0, 0.1);
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+
+        .checklist-box {
+            background: var(--bg-white);
+            padding: var(--space-md);
+            border-radius: var(--radius-md);
+            border: 1px solid #e2e8f0;
+            box-shadow: var(--shadow-sm);
+            margin-top: var(--space-md);
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-sm);
+            margin-bottom: var(--space-sm);
+            padding: var(--space-sm);
+            border-radius: var(--radius-sm);
+            transition: var(--transition);
+        }
+
+        .checklist-item:hover {
+            background: var(--bg-offwhite);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header role="banner">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo" aria-label="Consumer Rights Awareness Portal Home">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                <span>Awareness Portal</span>
+            </a>
+            <button class="mobile-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <nav role="navigation" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="rights.html">Know Your Rights</a></li>
+                    <li><a href="fraud-awareness.html">Be Aware</a></li>
+                    <li><a href="filing-guide.html">Resolution Guide</a></li>
+                    <li><a href="official-portals.html">Official Portals</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <h1 style="font-size: 2.5rem;">Consumer Protection Act (CPA) 2019</h1>
+        <p style="max-width: 800px; font-size: 1.1rem;">The CPA 2019 is the backbone of consumer defense in India. It
+            replaced the older 1986 Act to address modern challenges like e-commerce, direct selling, and digital fraud.
+        </p>
+
+        <section style="margin-top: var(--space-lg);">
+            <h2 style="font-size: 1.75rem;">The 3-Tier Redressal System</h2>
+            <p>Based on the value of your claim, you approach different levels of the Consumer Commission. This
+                hierarchy ensures that cases are handled efficiently.</p>
+
+            <div class="tier-ladder">
+                <!-- National -->
+                <div class="tier tier-3" style="margin-left: auto; margin-right: auto; width: 60%; transform: none;">
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                            <polyline points="9 22 9 12 15 12 15 22" />
+                        </svg>
+                        <h3>03. National Commission (NCDRC)</h3>
+                    </div>
+                    <span>Claims above ₹2 Crores</span>
+                    <p style="margin-top: 0.75rem; font-size: 0.95rem; opacity: 0.9;">The highest level, located in New
+                        Delhi. Handles high-value corporate cases and national-level appeals.</p>
+                </div>
+                <!-- State -->
+                <div class="tier tier-2" style="margin-left: auto; margin-right: auto; width: 80%; transform: none;">
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 18h12" />
+                            <path d="M6 14h12" />
+                            <path d="M6 10h12" />
+                            <path d="m3 22 9-20 9 20" />
+                        </svg>
+                        <h3>02. State Commission</h3>
+                    </div>
+                    <span>Claims ₹50 Lakhs to ₹2 Crores</span>
+                    <p style="margin-top: 0.75rem; font-size: 0.95rem; opacity: 0.9;">Handles larger claims and works as
+                        an appellate body against District Commission orders.</p>
+                </div>
+                <!-- District -->
+                <div class="tier tier-1" style="margin-left: auto; margin-right: auto; width: 100%; transform: none;">
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 21h18" />
+                            <path d="M3 7v1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7H3l.5-4h17l.5 4Z" />
+                            <path d="M4 21V11" />
+                            <path d="M7 21v-4" />
+                            <path d="M12 21v-6" />
+                            <path d="M17 21v-4" />
+                            <path d="M20 21V11" />
+                        </svg>
+                        <h3>01. District Commission</h3>
+                    </div>
+                    <span>Claims up to ₹50 Lakhs</span>
+                    <p style="margin-top: 0.75rem; font-size: 0.95rem; opacity: 0.9;">Located in almost every district.
+                        This is the first level of legal recourse for most everyday consumers.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="margin-top: var(--space-lg);">
+            <h2 style="font-size: 1.75rem;">Am I a "Consumer"?</h2>
+            <p>The law only protects you if you fall under its specific definition of a consumer. Check your eligibility
+                below:</p>
+
+            <div class="checklist-box">
+                <div class="checklist-item">
+                    <span style="color: green; font-size: 1.5rem; font-weight: bold;">&check;</span>
+                    <div><strong>You ARE a consumer if:</strong> You buy goods or hire services for personal use,
+                        whether online, offline, or through teleshopping.</div>
+                </div>
+                <div class="checklist-item" style="border-top: 1px solid #f1f5f9;">
+                    <span style="color: var(--error-red); font-size: 1.5rem; font-weight: bold;">&times;</span>
+                    <div><strong>You ARE NOT a consumer if:</strong> You buy goods for resale or for commercial purposes
+                        (business-to-business transactions).</div>
+                </div>
+                <div class="checklist-item" style="border-top: 1px solid #f1f5f9;">
+                    <span style="color: var(--error-red); font-size: 1.5rem; font-weight: bold;">&times;</span>
+                    <div><strong>You ARE NOT a consumer if:</strong> You obtained the goods/services for free (though
+                        medical services have specific case-law exceptions).</div>
+                </div>
+            </div>
+        </section>
+
+        <section style="margin-top: var(--space-lg);">
+            <div class="card"
+                style="background: var(--bg-offwhite); border: 2px dashed rgba(30, 58, 138, 0.2); padding: var(--space-lg); text-align: center;">
+                <h3 style="font-size: 2rem; color: var(--accent-amber);">Key Time Limit: 2 Years</h3>
+                <p style="font-size: 1.25rem;">You must file your complaint within <strong>2 years</strong> from the
+                    date of the incident. Don't let your rights expire due to delay.</p>
+                <br>
+                <a href="filing-guide.html" class="btn btn-primary">Start the Filing Process</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-disclaimer">
+                <strong>Disclaimer:</strong> This website is an independent awareness portal. It does not provide legal
+                advice, nor does it handle, process, or submit consumer complaints. All information is based on the
+                Consumer Protection Act 2019 and official government guidelines. Always verify details on official
+                portals (.gov.in).
+            </div>
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-md); border-top: 1px solid rgba(255,255,255,0.1); padding-top: var(--space-md);">
+                <div>
+                    <h4>Awareness Portal</h4>
+                    <p style="font-size: 0.85rem; opacity: 0.8;">Educating citizens since 2026. Your rights are your
+                        strength.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul style="list-style: none; font-size: 0.85rem;">
+                        <li><a href="rights.html">Know Your Rights</a></li>
+                        <li><a href="cpa-awareness.html" class="active">CPA Overview</a></li>
+                        <li><a href="fraud-awareness.html">Fraud Prevention</a></li>
+                        <li><a href="filing-guide.html">Filing Guide</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Legal & Privacy</h4>
+                    <ul style="list-style: none; font-size: 0.85rem;">
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="disclaimer.html#privacy">Privacy Policy</a></li>
+                        <li><a href="contact.html">Contact/Feedback</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Official Help</h4>
+                    <p style="font-size: 0.85rem;">National Consumer Helpline: <strong>1915</strong></p>
+                    <a href="https://consumerhelpline.gov.in" target="_blank" class="btn btn-secondary"
+                        style="font-size: 0.8rem; margin-top: 0.5rem; display: inline-block;">Official NCH Portal</a>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: var(--space-lg); font-size: 0.8rem; opacity: 0.6;">
+                &copy; 2026 Consumer Rights Awareness Portal | Frontend-Only Static Resource
+                <br>Last Updated: January 16, 2026
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

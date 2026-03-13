@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact the Consumer Rights Awareness Portal - Provide site feedback or report content errors. No legal advice or case handling provided.">
+    <title>Contact & Feedback | Consumer Rights Awareness Portal</title>
+
+    <!-- Design System -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        #contact-details {
+            display: none;
+            margin-top: var(--space-md);
+        }
+
+        .guardrail-box {
+            background: #fffbeb;
+            border: 2px solid var(--accent-amber);
+            padding: var(--space-lg);
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .form-check {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            cursor: pointer;
+            margin-top: var(--space-md);
+            background: white;
+            padding: var(--space-md);
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(217, 119, 6, 0.2);
+            transition: var(--transition);
+        }
+
+        .form-check:hover {
+            background: #fffcf0;
+        }
+
+        .form-check input {
+            width: 1.5rem;
+            height: 1.5rem;
+            margin-top: 0.1rem;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header role="banner">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo" aria-label="Consumer Rights Awareness Portal Home">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                <span>Awareness Portal</span>
+            </a>
+            <button class="mobile-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <nav role="navigation" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="rights.html">Know Your Rights</a></li>
+                    <li><a href="fraud-awareness.html">Be Aware</a></li>
+                    <li><a href="filing-guide.html">Resolution Guide</a></li>
+                    <li><a href="official-portals.html">Official Portals</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <h1 style="font-size: 2.5rem;">Contact & Feedback</h1>
+        <p style="max-width: 800px; margin-bottom: var(--space-lg); font-size: 1.1rem;">We value your input to help us
+            keep this portal accurate and accessible. Please read the following before reaching out.</p>
+
+        <!-- Guardrail Section -->
+        <div class="guardrail-box">
+            <h3 style="color: var(--accent-amber); font-size: 1.5rem;">Important Ethical Boundary</h3>
+            <p style="font-size: 1.1rem; margin-bottom: 1rem;">This portal is for educational purposes only. To maintain
+                our integrity as a neutral resource, we have strict rules for contact:</p>
+            <ul style="margin-left: 1.5rem; margin-top: 0.5rem; font-size: 1rem; line-height: 1.8;">
+                <li>We <strong>cannot</strong> provide legal advice on your specific case.</li>
+                <li>We <strong>do not</strong> handle, process, or submit consumer complaints.</li>
+                <li>Do <strong>not</strong> send us invoices, bank statements, or case files. They will be deleted.</li>
+            </ul>
+
+            <label class="form-check" for="ack-check">
+                <input type="checkbox" id="ack-check" onchange="toggleContact(this)">
+                <span>I understand that this portal is for <strong>educational awareness only</strong> and cannot help
+                    with my individual legal case or complaint filing.</span>
+            </label>
+        </div>
+
+        <!-- Hidden Contact Section -->
+        <div id="contact-details"
+            style="display: none; opacity: 0; transition: opacity 0.5s ease; margin-top: var(--space-lg);">
+            <div class="card" style="border-left: 5px solid var(--primary-blue);">
+                <h2 style="font-size: 1.75rem;">Get In Touch</h2>
+                <p>Use the form below for site corrections, broken links, or general feedback about the platform's
+                    educational content.</p>
+
+                <form id="contact-portal-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="full-name">Full Name</label>
+                        <input type="text" id="full-name" name="name" class="form-control" placeholder="Jane Doe"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email-address">Email Address</label>
+                        <input type="email" id="email-address" name="email" class="form-control"
+                            placeholder="jane@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Type of Inquiry</label>
+                        <select id="subject" name="subject" class="form-control" required>
+                            <option value="">Select an option...</option>
+                            <option value="feedback">General Feedback</option>
+                            <option value="correction">Content Correction</option>
+                            <option value="technical">Technical Issue</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" class="form-control" placeholder="How can we help you?"
+                            required></textarea>
+                    </div>
+
+                    <div style="margin-top: var(--space-sm);">
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </div>
+                </form>
+
+                <div id="form-success" style="display: none;">
+                    <div class="success-state">
+                        <div style="color: var(--secondary-teal); margin-bottom: var(--space-sm);">
+                            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                        </div>
+                        <h2 style="color: var(--primary-blue);">Message Received</h2>
+                        <p>Thank you for your feedback. Our team will review your message regarding site content or
+                            technical issues soon.</p>
+                        <a href="../index.html" class="btn btn-secondary">Back to Home</a>
+                    </div>
+                </div>
+
+                <p
+                    style="font-size: 0.9rem; color: var(--text-muted); margin-top: var(--space-md); padding-top: var(--space-sm); border-top: 1px solid rgba(0,0,0,0.05);">
+                    Note: Emails requesting legal aid or case handling will receive an automated redirection to the
+                    National Consumer Helpline (NCH).
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-disclaimer">
+                <strong>Disclaimer:</strong> This website is an independent awareness portal. It does not provide legal
+                advice, nor does it handle, process, or submit consumer complaints. All information is based on the
+                Consumer Protection Act 2019 and official government guidelines. Always verify details on official
+                portals (.gov.in).
+            </div>
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-md); border-top: 1px solid rgba(255,255,255,0.1); padding-top: var(--space-md);">
+                <div>
+                    <h4>Awareness Portal</h4>
+                    <p style="font-size: 0.85rem; opacity: 0.8;">Educating citizens since 2026. Your rights are your
+                        strength.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul style="list-style: none; font-size: 0.85rem;">
+                        <li><a href="rights.html">Know Your Rights</a></li>
+                        <li><a href="cpa-awareness.html">CPA Overview</a></li>
+                        <li><a href="fraud-awareness.html">Fraud Prevention</a></li>
+                        <li><a href="filing-guide.html">Filing Guide</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Legal & Privacy</h4>
+                    <ul style="list-style: none; font-size: 0.85rem;">
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="disclaimer.html#privacy">Privacy Policy</a></li>
+                        <li><a href="contact.html" class="active">Contact/Feedback</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Official Help</h4>
+                    <p style="font-size: 0.85rem;">National Consumer Helpline: <strong>1915</strong></p>
+                    <a href="https://consumerhelpline.gov.in" target="_blank" class="btn btn-secondary"
+                        style="font-size: 0.8rem; margin-top: 0.5rem; display: inline-block;">Official NCH Portal</a>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: var(--space-lg); font-size: 0.8rem; opacity: 0.6;">
+                &copy; 2026 Consumer Rights Awareness Portal | Frontend-Only Static Resource
+                <br>Last Updated: January 16, 2026
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../assets/js/main.js"></script>
+    <script>
+        function toggleContact(checkbox) {
+            const details = document.getElementById('contact-details');
+            if (checkbox.checked) {
+                details.style.display = 'block';
+                setTimeout(() => {
+                    details.style.opacity = '1';
+                }, 10);
+                setTimeout(() => {
+                    details.scrollIntoView({ behavior: 'smooth' });
+                }, 100);
+            } else {
+                details.style.opacity = '0';
+                setTimeout(() => {
+                    details.style.display = 'none';
+                }, 500);
+            }
+        }
+    </script>
+</body>
+
+</html>

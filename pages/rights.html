@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Understand the 6 basic Consumer Rights in India: Safety, Information, Choice, Heard, Redressal, and Education.">
+    <title>Know Your Rights | Consumer Rights Awareness Portal</title>
+
+    <!-- Design System -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        .rights-grid {
+            margin-top: var(--space-md);
+            display: grid;
+            gap: var(--space-sm);
+        }
+
+        details {
+            background: var(--bg-white);
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        details:hover {
+            box-shadow: var(--shadow-md);
+        }
+
+        summary {
+            padding: var(--space-sm) var(--space-md);
+            font-weight: 700;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--primary-blue);
+            font-size: 1.25rem;
+            transition: var(--transition);
+        }
+
+        summary::after {
+            content: '+';
+            font-size: 1.5rem;
+            font-family: monospace;
+        }
+
+        details[open] summary::after {
+            content: '-';
+        }
+
+        details[open] summary {
+            background: var(--bg-offwhite);
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .details-content {
+            padding: var(--space-md);
+            background: white;
+        }
+
+        .right-section {
+            margin-bottom: var(--space-md);
+        }
+
+        .right-section h4 {
+            color: var(--secondary-teal);
+            margin-bottom: 0.25rem;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 0.05em;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header role="banner">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo" aria-label="Consumer Rights Awareness Portal Home">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                <span>Awareness Portal</span>
+            </a>
+            <button class="mobile-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <nav role="navigation" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="rights.html" class="active">Know Your Rights</a></li>
+                    <li><a href="fraud-awareness.html">Be Aware</a></li>
+                    <li><a href="filing-guide.html">Resolution Guide</a></li>
+                    <li><a href="official-portals.html">Official Portals</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <h1 style="font-size: 2.5rem;">Your 6 Statutory Rights</h1>
+        <p style="max-width: 800px; margin-bottom: var(--space-lg); font-size: 1.1rem;">In India, the Consumer
+            Protection Act guarantees six basic rights. Click on each card below to understand what it means for you and
+            how to exercise it in daily life.</p>
+
+        <div class="rights-grid">
+            <!-- Right to Safety -->
+            <details id="safety">
+                <summary>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="color: var(--secondary-teal);">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                        01. Right to Safety
+                    </div>
+                </summary>
+                <div class="details-content">
+                    <div class="right-section">
+                        <h4>Simple Meaning</h4>
+                        <p>You have the right to be protected against products or services that could harm your life,
+                            health, or property.</p>
+                    </div>
+                    <div class="right-section">
+                        <h4>Real-Life Example</h4>
+                        <p>An electrical appliance should not have faulty wiring that causes shocks; food products
+                            should not contain harmful unregistered chemicals.</p>
+                    </div>
+                    <div class="right-section">
+                        <h4>How to Exercise It</h4>
+                        <p>Look for certification marks (like ISI or AGMARK) and read safety instructions before using a
+                            product. If a product is unsafe, stop using it and report it immediately.</p>
+                    </div>
+                </div>
+            </details>
+
+            <!-- Right to Information -->
+            <details id="information">
+                <summary>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="color: var(--secondary-teal);">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M12 16v-4" />
+                            <path d="M12 8h.01" />
+                        </svg>
+                        02. Right to Information
+                    </div>
+                </summary>
+                <div class="details-content">
+                    <div class="right-section">
+                        <h4>Simple Meaning</h4>
+                        <p>You have the right to know the truth about the quality, quantity, price, and ingredients of
+                            what you buy.</p>
+                    </div>
+                    <div class="right-section">
+                        <h4>Real-Life Example</h4>
+                        <p>A clothing item should clearly state the fabric type; a food packet must show the expiry date
+                            and MRP (Maximum Retail Price).</p>
+                    </div>
+                    <div class="right-section">
+                        <h4>How to Exercise It</h4>
+                        <p>Always read labels carefully. If information is missing or misleading, ask the seller for
+                            clarity before paying.</p>
+                    </div>
+                </div>
+            </details>
+
+            <!-- Right to Choose -->
+            <details id="choose">
+                <summary>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="color: var(--secondary-teal);">
+                            <path d="M2 12h10" />
+                            <path d="m7 7 5 5-5 5" />
+                            <path d="m17 7 5 5-5 5" />
+                            <path d="M12 12h10" />
+                        </svg>
+                        03. Right to Choose
+                    </div>
+                </summary>
+                <div class="details-content">
+                    <div class="right-section">
+                        <h4>Simple Meaning</h4>
+                        <p>You should have access to a variety of products at competitive prices, and no one should
+                            force you to buy a specific brand.</p>
+                    </div>
+                    <div class="right-section">
+                        <h4>Real-Life Example</h4>
+                        <p>A shopkeeper cannot force you to buy a specific brand of toothpaste just because they have
+                            more stock of it.</p>
+                    </div>
+                    <div class="right-section">
+                        <h4>How to Exercise It</h4>
+                        <p>Use your power to "shop around." If a seller pressures you, you have every right to walk away
+                            and buy from a different outlet.</p>
+                    </div>
+                </div>
+            </details>
+
+            <!-- Right to be Heard -->
+            <details id="heard">
+                <summary>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="color: var(--secondary-teal);">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                        </svg>
+                        04. Right to be Heard
+                    </div>
+                </summary>
+                <div class="details-content">
+                    <div class="right-section">
+                        <h4>Simple Meaning</h4>
+                        <p>You have the right to voice your dissatisfaction, and your complaint must be considered by
+                            the appropriate authority.</p>
+                    </div>
+                    <div class="right-section">
+                        <h4>Real-Life Example</h4>
+                        <p>If you report a billing error to a service provider, they are legally required to listen and
+                            respond to your concern.</p>
+                    </div>
+                    <div class="right-section">
+                        <h4>How to Exercise It</h4>
+                        <p>Keep records of your communications. Use official feedback channels and customer care numbers
+                            to log your issues formally.</p>
+                    </div>
+                </div>
+            </details>
+
+            <!-- Right to Redressal -->
+            <details id="redressal">
+                <summary>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="color: var(--secondary-teal);">
+                            <path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9Z" />
+                            <path d="m3 9 2.45-4.91A2 2 0 0 1 7.24 3h9.52a2 2 0 0 1 1.8 1.09L21 9" />
+                            <path d="M12 3v6" />
+                        </svg>
+                        05. Right to Redressal
+                    </div>
+                </summary>
+                <div class="details-content">
+                    <div class="right-section">
+                        <h4>Simple Meaning</h4>
+                        <p>If you have been treated for unfairly or sold a faulty product, you have the right to a fair
+                            settlement (like a refund, replacement, or repair).</p>
+                    </div>
+                    <div class="right-section">
+                        <h4>Real-Life Example</h4>
+                        <p>If a "1-year warranty" laptop fails in two months, you are entitled to a free repair or
+                            replacement.</p>
+                    </div>
+                    <div class="right-section">
+                        <h4>How to Exercise It</h4>
+                        <p>Start by sending a written notice to the seller. If they don't respond, the next step is the
+                            official government grievance portal.</p>
+                    </div>
+                </div>
+            </details>
+
+            <!-- Right to Education -->
+            <details id="education">
+                <summary>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="color: var(--secondary-teal);">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                        </svg>
+                        06. Right to Consumer Education
+                    </div>
+                </summary>
+                <div class="details-content">
+                    <div class="right-section">
+                        <h4>Simple Meaning</h4>
+                        <p>You have the right to acquire the knowledge and skills needed to be an informed consumer
+                            throughout your life.</p>
+                    </div>
+                    <div class="right-section">
+                        <h4>Real-Life Example</h4>
+                        <p>Using this website to learn about your rights is a direct exercise of this legal right.</p>
+                    </div>
+                    <div class="right-section">
+                        <h4>How to Exercise It</h4>
+                        <p>Stay updated on new consumer laws, attend awareness workshops, and share what you learn with
+                            your family and friends.</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <div class="card"
+            style="margin-top: var(--space-lg); border-left: 5px solid var(--accent-amber); background: #fffbeb;">
+            <h3>Ready to take action?</h3>
+            <p>If you believe one of your rights has been violated, don't let it slide. Learning how to document and
+                file is the next step.</p>
+            <br>
+            <a href="filing-guide.html" class="btn btn-primary">How to File a Complaint</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-disclaimer">
+                <strong>Disclaimer:</strong> This website is an independent awareness portal. It does not provide legal
+                advice, nor does it handle, process, or submit consumer complaints. All information is based on the
+                Consumer Protection Act 2019 and official government guidelines. Always verify details on official
+                portals (.gov.in).
+            </div>
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-md); border-top: 1px solid rgba(255,255,255,0.1); padding-top: var(--space-md);">
+                <div>
+                    <h4>Awareness Portal</h4>
+                    <p style="font-size: 0.85rem; opacity: 0.8;">Educating citizens since 2026. Your rights are your
+                        strength.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul style="list-style: none; font-size: 0.85rem;">
+                        <li><a href="rights.html" class="active">Know Your Rights</a></li>
+                        <li><a href="cpa-awareness.html">CPA Overview</a></li>
+                        <li><a href="fraud-awareness.html">Fraud Prevention</a></li>
+                        <li><a href="filing-guide.html">Filing Guide</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Legal & Privacy</h4>
+                    <ul style="list-style: none; font-size: 0.85rem;">
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="disclaimer.html#privacy">Privacy Policy</a></li>
+                        <li><a href="contact.html">Contact/Feedback</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Official Help</h4>
+                    <p style="font-size: 0.85rem;">National Consumer Helpline: <strong>1915</strong></p>
+                    <a href="https://consumerhelpline.gov.in" target="_blank" class="btn btn-secondary"
+                        style="font-size: 0.8rem; margin-top: 0.5rem; display: inline-block;">Official NCH Portal</a>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: var(--space-lg); font-size: 0.8rem; opacity: 0.6;">
+                &copy; 2026 Consumer Rights Awareness Portal | Frontend-Only Static Resource
+                <br>Last Updated: January 16, 2026
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interstitial Warning Modal -->
+    <div id="interstitial-modal" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+        <div class="modal-content card" style="max-width: 500px; margin: 0 auto;">
+            <h3 id="modal-title">Leaving Awareness Portal</h3>
+            <p>You are now being redirected to an official government website (.gov.in).</p>
+            <div style="display: flex; gap: var(--space-sm); justify-content: center; margin-top: var(--space-md);">
+                <button id="modal-proceed" class="btn btn-primary">Proceed</button>
+                <button id="modal-cancel" class="btn btn-secondary">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

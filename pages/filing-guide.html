@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Step-by-step roadmap for filing a consumer complaint in India, from internal grievance to official commission filing.">
+    <title>Filing Guide | Consumer Rights Awareness Portal</title>
+
+    <!-- Design System -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        .process-tracker {
+            position: relative;
+            margin: var(--space-lg) 0;
+            padding-left: 4rem;
+        }
+
+        .process-tracker::before {
+            content: '';
+            position: absolute;
+            left: 1.25rem;
+            top: 0.5rem;
+            bottom: 0.5rem;
+            width: 4px;
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+
+        .step {
+            position: relative;
+            margin-bottom: var(--space-lg);
+            background: white;
+            padding: var(--space-md);
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #f1f5f9;
+            transition: var(--transition);
+        }
+
+        .step:hover {
+            transform: translateX(10px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .step-num {
+            position: absolute;
+            left: -3.8rem;
+            top: 1rem;
+            width: 2.5rem;
+            height: 2.5rem;
+            background: var(--primary-gradient);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.25rem;
+            z-index: 1;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .doc-checklist {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--space-md);
+            margin-top: var(--space-md);
+        }
+
+        .check-card {
+            background: var(--bg-white);
+            padding: var(--space-md);
+            border-radius: var(--radius-md);
+            border: 1px solid #e2e8f0;
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+            transition: var(--transition);
+        }
+
+        .check-card:hover {
+            border-color: var(--primary-blue);
+            background: var(--bg-offwhite);
+        }
+
+        .check-card span {
+            color: #16a34a;
+            font-weight: bold;
+            font-size: 1.25rem;
+        }
+
+        .sample-template {
+            background: #f8fafc;
+            padding: var(--space-lg);
+            border-radius: var(--radius-md);
+            font-family: 'Courier New', Courier, monospace;
+            white-space: pre-wrap;
+            border: 1px solid #cbd5e1;
+            margin-top: var(--space-sm);
+            line-height: 1.4;
+            color: #334155;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header role="banner">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo" aria-label="Consumer Rights Awareness Portal Home">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                <span>Awareness Portal</span>
+            </a>
+            <button class="mobile-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <nav role="navigation" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="rights.html">Know Your Rights</a></li>
+                    <li><a href="fraud-awareness.html">Be Aware</a></li>
+                    <li><a href="filing-guide.html" class="active">Resolution Guide</a></li>
+                    <li><a href="official-portals.html">Official Portals</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <h1 style="font-size: 2.5rem;">The Filing Roadmap</h1>
+        <p style="max-width: 800px; font-size: 1.1rem;">Approaching an official commission should be your final step.
+            Most issues can be resolved through systematic documentation and formal notice.</p>
+
+        <!-- Preparation & Documentation -->
+        <section style="margin-top: var(--space-lg);">
+            <h2 style="font-size: 1.75rem;">Phase 0: Evidence Gathering</h2>
+            <p>Before you begin, ensure you have the necessary evidence. A complaint without proof is easily dismissed
+                in court.</p>
+            <div class="doc-checklist">
+                <div class="check-card">
+                    <div style="color: var(--secondary-teal);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1Z" />
+                            <path d="M14 8H8" />
+                            <path d="M16 12H8" />
+                            <path d="M13 16H8" />
+                        </svg>
+                    </div>
+                    <div><strong>Proof of Purchase</strong>
+                        <p style="font-size: 0.9rem; margin: 0;">Invoices, receipts, or bank statements showing
+                            transaction details.</p>
+                    </div>
+                </div>
+                <div class="check-card">
+                    <div style="color: var(--secondary-teal);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+                            <polyline points="14 2 14 8 20 8" />
+                        </svg>
+                    </div>
+                    <div><strong>Warranty Docs</strong>
+                        <p style="font-size: 0.9rem; margin: 0;">Warranty certificates or digital guarantee records from
+                            the seller.</p>
+                    </div>
+                </div>
+                <div class="check-card">
+                    <div style="color: var(--secondary-teal);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                        </svg>
+                    </div>
+                    <div><strong>Communication Logs</strong>
+                        <p style="font-size: 0.9rem; margin: 0;">Copies of emails, chat transcripts, or call logs with
+                            the company.</p>
+                    </div>
+                </div>
+                <div class="check-card">
+                    <div style="color: var(--secondary-teal);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />
+                            <circle cx="12" cy="13" r="3" />
+                        </svg>
+                    </div>
+                    <div><strong>Product Evidence</strong>
+                        <p style="font-size: 0.9rem; margin: 0;">Clear photos or videos showcasing the defect or
+                            deficiency in service.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step-by-Step Tracker -->
+        <section style="margin-top: var(--space-lg);">
+            <h2 style="font-size: 1.75rem;">Step-by-Step Resolution</h2>
+            <div class="process-tracker">
+                <div class="step">
+                    <div class="step-num">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                        </svg>
+                    </div>
+                    <h3>Internal Grievance</h3>
+                    <p>Report the issue through the company's official customer care. <strong>Always insist on a Docket
+                            Number</strong>. Allow 7-15 days for a resolution.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <polyline points="14 2 14 8 20 8" />
+                            <line x1="16" y1="13" x2="8" y2="13" />
+                            <line x1="16" y1="17" x2="8" y2="17" />
+                            <polyline points="10 9 9 9 8 9" />
+                        </svg>
+                    </div>
+                    <h3>Formal Legal Notice</h3>
+                    <p>If the company is unresponsive, send a formal written notice (via Registered Post AD or Speed
+                        Post) stating your intent to approach the Consumer Commission. Give a 15-day deadline.</p>
+                    <details
+                        style="background: var(--bg-offwhite); border-radius: var(--radius-sm); border: 1px solid #cbd5e1; margin-top: 1rem;">
+                        <summary style="font-size: 1rem; color: var(--primary-blue); padding: 1rem;">View Sample Notice
+                            Template</summary>
+                        <div class="sample-template">
+                            To,
+                            The Manager, [Company Name]
+                            [Company Address]
+
+                            Subject: Notice for [Defect/Deficiency] regarding Invoice: [Number]
+
+                            Dear Sir/Madam,
+
+                            I am writing to notify you of a persistent issue with the [Product/Service] purchased on
+                            [Date]. Despite my previous complaints (Docket ID: [ID]), the issue remains unresolved.
+
+                            I hereby request you to provide a [Refund / Replacement / Repair] within 15 days of
+                            receiving this notice. Failing which, I shall be constrained to initiate legal proceedings
+                            in the Consumer Commission.
+
+                            Sincerely,
+                            [Your Name]
+                        </div>
+                    </details>
+                </div>
+                <div class="step">
+                    <div class="step-num">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    <h3>Official Filing</h3>
+                    <p>If the notice period ends without a resolution, you can file an official complaint on the
+                        National Consumer Helpline or approach the Consumer Commission via E-Daakhil.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Official Redirection -->
+        <section class="card"
+            style="margin-top: var(--space-lg); background: var(--primary-gradient); color: white; text-align: center; padding: var(--space-lg); border: none;">
+            <h3 style="color: white; font-size: 1.75rem;">Take Formal Action</h3>
+            <p
+                style="color: rgba(255,255,255,0.9); font-size: 1.1rem; max-width: 700px; margin: 0 auto var(--space-md);">
+                Our portal provides the roadmap. The actual legal journey begins at these official government gateways.
+            </p>
+            <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap;">
+                <a href="https://consumerhelpline.gov.in" target="_blank" class="btn"
+                    style="background: white; color: var(--primary-blue);">National Consumer Helpline</a>
+                <a href="https://edaakhil.nic.in" target="_blank" class="btn"
+                    style="background: rgba(255,255,255,0.2); color: white; border: 1px solid white;">E-Daakhil Court
+                    Filing</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-disclaimer">
+                <strong>Disclaimer:</strong> This website is an independent awareness portal. It does not provide legal
+                advice, nor does it handle, process, or submit consumer complaints. All information is based on the
+                Consumer Protection Act 2019 and official government guidelines. Always verify details on official
+                portals (.gov.in).
+            </div>
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-md); border-top: 1px solid rgba(255,255,255,0.1); padding-top: var(--space-md);">
+                <div>
+                    <h4>Awareness Portal</h4>
+                    <p style="font-size: 0.85rem; opacity: 0.8;">Educating citizens since 2026. Your rights are your
+                        strength.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul style="list-style: none; font-size: 0.85rem;">
+                        <li><a href="rights.html">Know Your Rights</a></li>
+                        <li><a href="cpa-awareness.html">CPA Overview</a></li>
+                        <li><a href="fraud-awareness.html">Fraud Prevention</a></li>
+                        <li><a href="filing-guide.html" class="active">Filing Guide</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Legal & Privacy</h4>
+                    <ul style="list-style: none; font-size: 0.85rem;">
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="disclaimer.html#privacy">Privacy Policy</a></li>
+                        <li><a href="contact.html">Contact/Feedback</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Official Help</h4>
+                    <p style="font-size: 0.85rem;">National Consumer Helpline: <strong>1915</strong></p>
+                    <a href="https://consumerhelpline.gov.in" target="_blank" class="btn btn-secondary"
+                        style="font-size: 0.8rem; margin-top: 0.5rem; display: inline-block;">Official NCH Portal</a>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: var(--space-lg); font-size: 0.8rem; opacity: 0.6;">
+                &copy; 2026 Consumer Rights Awareness Portal | Frontend-Only Static Resource
+                <br>Last Updated: January 16, 2026
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interstitial Warning Modal -->
+    <div id="interstitial-modal" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+        <div class="modal-content card" style="max-width: 500px; margin: 0 auto;">
+            <h3 id="modal-title">Leaving Awareness Portal</h3>
+            <p>You are now being redirected to an official government website (.gov.in).</p>
+            <div style="display: flex; gap: var(--space-sm); justify-content: center; margin-top: var(--space-md);">
+                <button id="modal-proceed" class="btn btn-primary">Proceed</button>
+                <button id="modal-cancel" class="btn btn-secondary">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

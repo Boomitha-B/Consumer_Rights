@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Consumer Rights Awareness Portal - Empowering citizens with knowledge about consumer protection laws and grievance redressal in India.">
+    <title>Consumer Rights Awareness Portal | Empowering Citizens</title>
+
+    <!-- Design System -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Google Fonts for Accessibility -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header role="banner">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" aria-label="Consumer Rights Awareness Portal Home">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                <span>Awareness Portal</span>
+            </a>
+            <button class="mobile-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <nav role="navigation" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="pages/rights.html">Know Your Rights</a></li>
+                    <li><a href="pages/fraud-awareness.html">Be Aware</a></li>
+                    <li><a href="pages/filing-guide.html">Resolution Guide</a></li>
+                    <li><a href="pages/official-portals.html">Official Portals</a></li>
+                    <li><a href="pages/about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero-bg"
+            style="background: linear-gradient(rgba(30, 58, 138, 0.85), rgba(30, 58, 138, 0.85)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&q=80&w=2070'); background-size: cover; background-position: center;">
+            <div class="container" style="text-align: center;">
+                <h1 style="font-size: 3.5rem; margin-bottom: var(--space-sm);">Empowering You with Consumer Knowledge
+                </h1>
+                <p
+                    style="font-size: 1.4rem; opacity: 0.9; max-width: 850px; margin: 0 auto var(--space-lg); line-height: 1.5;">
+                    The independent resource for citizen education. Understand your rights under the Consumer Protection
+                    Act and navigate grievance redressal safely.
+                </p>
+                <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap;">
+                    <a href="pages/rights.html" class="btn btn-secondary" style="background: white; border: none;">Start
+                        Learning My Rights</a>
+                    <a href="pages/filing-guide.html" class="btn"
+                        style="background: rgba(255,255,255,0.2); color: white; border: 1px solid white;">I have a
+                        Grievance</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Common Problems (Empathy Section) -->
+        <section class="section">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: var(--space-lg); font-size: 2.25rem;">Navigating
+                    Marketplace Challenges</h2>
+                <div
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--space-lg);">
+                    <div class="card">
+                        <div style="margin-bottom: var(--space-sm); color: var(--secondary-teal);">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                                <path d="M3 6h18" />
+                                <path d="M16 10a4 4 0 0 1-8 0" />
+                            </svg>
+                        </div>
+                        <h3>E-Commerce Issues</h3>
+                        <p>Faced a return denial or received a defective product from an online marketplace? Know your
+                            return rights.</p>
+                        <a href="pages/fraud-awareness.html">Learn more &rarr;</a>
+                    </div>
+                    <div class="card">
+                        <div style="margin-bottom: var(--space-sm); color: var(--secondary-teal);">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="4" y="2" width="16" height="20" rx="2" />
+                                <path d="M9 22v-4h6v4" />
+                                <path d="M8 6h.01" />
+                                <path d="M16 6h.01" />
+                                <path d="M8 10h.01" />
+                                <path d="M16 10h.01" />
+                                <path d="M8 14h.01" />
+                                <path d="M16 14h.01" />
+                            </svg>
+                        </div>
+                        <h3>Service Deficiency</h3>
+                        <p>Poor quality of service in banking, healthcare, or telecommunications? You have a right to
+                            redressal.</p>
+                        <a href="pages/rights.html#redressal">See your rights &rarr;</a>
+                    </div>
+                    <div class="card">
+                        <div style="margin-bottom: var(--space-sm); color: var(--secondary-teal);">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z" />
+                                <path d="M12 9v4" />
+                                <path d="M12 17h.01" />
+                            </svg>
+                        </div>
+                        <h3>Unfair Trade Practices</h3>
+                        <p>Spot misleading advertisements, hidden charges, and MRP violations before they impact you.
+                        </p>
+                        <a href="pages/fraud-awareness.html">Spot the signs &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rights Overview -->
+        <section class="section"
+            style="background: var(--bg-white); border-top: 1px solid #eef2f6; border-bottom: 1px solid #eef2f6;">
+            <div class="container">
+                <div
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: var(--space-lg); align-items: center;">
+                    <div>
+                        <h2 style="font-size: 2rem;">The 6 Statutory Consumer Rights</h2>
+                        <p style="font-size: 1.1rem; margin-bottom: var(--space-md);">Every consumer in India is legally
+                            entitled to six basic rights designed to ensure a fair, transparent, and safe marketplace.
+                        </p>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-sm);">
+                            <div class="card"
+                                style="padding: var(--space-sm); border: none; background: var(--bg-offwhite);"><strong
+                                    style="color: var(--primary-blue);">1.</strong> Right to Safety</div>
+                            <div class="card"
+                                style="padding: var(--space-sm); border: none; background: var(--bg-offwhite);"><strong
+                                    style="color: var(--primary-blue);">2.</strong> Right to Information</div>
+                            <div class="card"
+                                style="padding: var(--space-sm); border: none; background: var(--bg-offwhite);"><strong
+                                    style="color: var(--primary-blue);">3.</strong> Right to Choose</div>
+                            <div class="card"
+                                style="padding: var(--space-sm); border: none; background: var(--bg-offwhite);"><strong
+                                    style="color: var(--primary-blue);">4.</strong> Right to be Heard</div>
+                            <div class="card"
+                                style="padding: var(--space-sm); border: none; background: var(--bg-offwhite);"><strong
+                                    style="color: var(--primary-blue);">5.</strong> Right to Redressal</div>
+                            <div class="card"
+                                style="padding: var(--space-sm); border: none; background: var(--bg-offwhite);"><strong
+                                    style="color: var(--primary-blue);">6.</strong> Right to Education</div>
+                        </div>
+                        <br>
+                        <a href="pages/rights.html" class="btn btn-primary">Detailed Rights Guide</a>
+                    </div>
+                    <div class="card"
+                        style="background: var(--primary-blue); color: white; padding: var(--space-lg); border-radius: var(--radius-lg);">
+                        <h3 style="color: white; font-size: 1.75rem;">Platform Awareness</h3>
+                        <p style="color: rgba(255,255,255,0.9);">This portal is for <strong>educational purposes
+                                only</strong>. We do not provide legal advice, nor do we file complaints on behalf of
+                            citizens.</p>
+                        <hr
+                            style="border: none; border-top: 1px solid rgba(255,255,255,0.2); margin: var(--space-md) 0;">
+                        <p style="font-size: 0.95rem; opacity: 0.8;">For official complaint filing, please use the links
+                            in our Resolution Guide.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Decision Bridge (Filing) -->
+        <section class="section">
+            <div class="container" style="text-align: center;">
+                <h2>How to Resolve a Complaint?</h2>
+                <p style="margin-bottom: var(--space-lg);">Resolving a consumer issue follows a structured legal path.
+                    Don't panic; follow the steps.</p>
+                <div style="display: flex; justify-content: center; gap: var(--space-md); flex-wrap: wrap;">
+                    <div style="max-width: 250px;">
+                        <div style="font-size: 2rem; font-weight: 800; color: var(--secondary-teal);">01</div>
+                        <h4>Collect Proof</h4>
+                        <p>Gather invoices, photos, and emails.</p>
+                    </div>
+                    <div style="max-width: 250px;">
+                        <div style="font-size: 2rem; font-weight: 800; color: var(--secondary-teal);">02</div>
+                        <h4>Send Notice</h4>
+                        <p>Write formally to the seller/provider.</p>
+                    </div>
+                    <div style="max-width: 250px;">
+                        <div style="font-size: 2rem; font-weight: 800; color: var(--secondary-teal);">03</div>
+                        <h4>File Officially</h4>
+                        <p>Use the National Consumer Helpline.</p>
+                    </div>
+                </div>
+                <br><br>
+                <a href="pages/filing-guide.html" class="btn btn-secondary">View Step-by-Step Filing Guide</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-disclaimer">
+                <strong>Disclaimer:</strong> This website is an independent awareness portal. It does not provide legal
+                advice, nor does it handle, process, or submit consumer complaints. All information is based on the
+                Consumer Protection Act 2019 and official government guidelines. Always verify details on official
+                portals (.gov.in).
+            </div>
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-md); border-top: 1px solid rgba(255,255,255,0.1); padding-top: var(--space-md);">
+                <div>
+                    <h4>Awareness Portal</h4>
+                    <p style="font-size: 0.85rem; opacity: 0.8;">Educating citizens since 2026. Your rights are your
+                        strength.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul style="list-style: none; font-size: 0.85rem;">
+                        <li><a href="pages/rights.html">Know Your Rights</a></li>
+                        <li><a href="pages/cpa-awareness.html">CPA Overview</a></li>
+                        <li><a href="pages/fraud-awareness.html">Fraud Prevention</a></li>
+                        <li><a href="pages/filing-guide.html">Filing Guide</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Legal & Privacy</h4>
+                    <ul style="list-style: none; font-size: 0.85rem;">
+                        <li><a href="pages/disclaimer.html">Disclaimer</a></li>
+                        <li><a href="pages/disclaimer.html#privacy">Privacy Policy</a></li>
+                        <li><a href="pages/contact.html">Contact/Feedback</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Official Help</h4>
+                    <p style="font-size: 0.85rem;">National Consumer Helpline: <strong>1915</strong></p>
+                    <a href="https://consumerhelpline.gov.in" target="_blank" class="btn btn-secondary"
+                        style="font-size: 0.8rem; margin-top: 0.5rem; display: inline-block;">Official NCH Portal</a>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: var(--space-lg); font-size: 0.8rem; opacity: 0.6;">
+                &copy; 2026 Consumer Rights Awareness Portal | Frontend-Only Static Resource
+                <br>Last Updated: January 16, 2026
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interstitial Warning Modal -->
+    <div id="interstitial-modal" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+        <div class="modal-content card">
+            <h3 id="modal-title">Leaving Awareness Portal</h3>
+            <p>You are now being redirected to an official government website (.gov.in). Our educational guidance ends
+                here.</p>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Please follow official government instructions for
+                filing your complaint.</p>
+            <div style="display: flex; gap: var(--space-sm); justify-content: center; margin-top: var(--space-md);">
+                <button id="modal-proceed" class="btn btn-primary">Proceed to Official Site</button>
+                <button id="modal-cancel" class="btn">Stay on this Portal</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
